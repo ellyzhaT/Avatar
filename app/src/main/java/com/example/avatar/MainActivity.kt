@@ -36,7 +36,7 @@ fun AvatarApp() {
             TopAppBar(
                 title = { Text("AvatarApp", color = Color.White) },
                 colors = TopAppBarDefaults.topAppBarColors(
-                    containerColor = Color(0xFFFF1493) // Pink Fanta
+                    containerColor = Color(0xFF9C27B0) // Purple
                 )
             )
         }
@@ -44,7 +44,7 @@ fun AvatarApp() {
         AvatarScreen(
             modifier = Modifier
                 .padding(innerPadding)
-                .background(Color(0xFFFFD1DC)) // Pink Pastel
+                .background(Color(0xFFFFD1DC)) // pink soft
         )
     }
 }
